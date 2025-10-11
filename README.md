@@ -30,11 +30,12 @@
 		<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white">
 <!-- 		<img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white"> -->
 <!-- 		<img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white"> -->
-	
+
 </div>
 <div align=center>
 	<br>
-	<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=young-ok-sin&layout=compact">
+	<img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=ogi">
   	<img src="https://github-readme-stats.vercel.app/api?username=young-ok-sin&show_icons=true&theme=holi">
+	<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=young-ok-sin&layout=compact">
   	</br>
 </div>
