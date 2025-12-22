@@ -35,6 +35,7 @@
 <div align=center>
 	<br>
 	<img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=ogi">
+	<img src="http://mazandi.herokuapp.com/api?handle=ogi&theme=warm">
   	<img src="https://github-readme-stats.vercel.app/api?username=young-ok-sin&show_icons=true&theme=holi">
 	<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=young-ok-sin&layout=compact">
   	</br>
