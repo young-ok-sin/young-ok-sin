@@ -27,7 +27,7 @@
 - GitHub OAuth, JWT 인증 및 AES-GCM 기반 API Key 암호화
 - Jenkins CI/CD 및 Prometheus, Grafana, Loki 기반 모니터링 구성
 
-### 02. MOA · AI 기반 저축 목표 관리 서비스
+### 02. [MOA](https://github.com/amagetdone/MoA) · AI 기반 저축 목표 관리 서비스
 
 `2026.02 – 2026.04` · `7인 팀` · **Backend**
 
