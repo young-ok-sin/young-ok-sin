@@ -27,7 +27,7 @@
 - GitHub OAuth, JWT 인증 및 AES-GCM 기반 API Key 암호화
 - Jenkins CI/CD 및 Prometheus, Grafana, Loki 기반 모니터링 구성
 
-### 02. [MOA](https://github.com/amagetdone/MoA) · AI 기반 저축 목표 관리 서비스
+### 02. [MOA](https://github.com/amagetdone/MoA) · 소비 기반 저축 목표 관리 서비스
 
 `2026.02 – 2026.04` · `7인 팀` · **Backend**
 
@@ -42,7 +42,7 @@
 
 <!-- MOA 공개 저장소 URL을 확인한 후 프로젝트 제목에 링크를 추가하세요. -->
 
-### 03. [RAWFISHS](https://github.com/feelskeptical/Rawfish-s) · AI 기반 실시간 화상회의 서비스
+### 03. [RAWFISHS](https://github.com/feelskeptical/Rawfish-s) · 효율적인 회의를 지원하는 실시간 화상회의 서비스
 
 `2026.01 – 2026.02` · **Backend**
 
